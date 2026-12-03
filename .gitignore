@@ -1,0 +1,18 @@
+# data and secrets never go in git
+data/raw/*
+data/tmdb/*
+!data/raw/.gitkeep
+!data/tmdb/.gitkeep
+.env
+
+# build output
+target/
+dist/
+node_modules/
+spark-checkpoints/
+__pycache__/
+
+# editors and logs
+.idea/
+.vscode/
+*.log
